@@ -21,6 +21,8 @@ git checkout --no-track -B main origin/week1day3-end
 git checkout -b harness
 ```
 
+If `data/accountable.db` is from your own build, rename it before you run mine. The command is in the README, under [Switching to my version](../../README.md#switching-to-my-version).
+
 Install gitleaks once.
 
 Mac:
@@ -100,6 +102,8 @@ git commit -m "Harness: hooks"
 
 ### Feedback in the loop: add CI
 
+If `git remote -v` doesn't show a remote called `fork`, first follow "Fork the repo" at the top of the [Day 3 instructions](week1day3.md).
+
 Open your fork on GitHub and click the **Actions** tab. If GitHub asks, enable workflows. Then:
 
 ```
@@ -111,6 +115,8 @@ git add .
 git commit -m "Harness: CI"
 git push fork harness
 ```
+
+After each push to your fork, GitHub offers to open a pull request, with a **Compare & pull request** button on your fork's page and a link in git's output. You can ignore both: the merges happen on your own machine, and a pull request would go into my repo.
 
 Watch the run in the **Actions** tab until it passes. Mine took about 15 minutes. If it fails, open the run, copy the error and ask your agent to find the root cause and fix it. Then commit and push again.
 
